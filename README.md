@@ -1,2 +1,1 @@
-# nanmin
 Assignment 
